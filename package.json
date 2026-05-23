@@ -1,0 +1,19 @@
+{
+  "name": "waleska-fishing-alert-web",
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "check": "node src/check-once.mjs",
+    "test-discord": "node src/test-discord.mjs",
+    "test-sms": "node src/test-sms.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.19.2",
+    "twilio": "^5.4.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
